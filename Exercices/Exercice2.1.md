@@ -2,11 +2,11 @@
 
 ## Schéma A
 
-Le schéma utilise une architecture de type microservice puisque chacun des blocs gère une fonctionnalité et pourrait être déployé de manière individuel
+Le schéma utilise une architecture de type client serveur
 
 ## Schéma B
 
-Le schéma utilise une architecture de type hexagonale car on remarque plusieurs couches empilée de manière verticale.
+Le schéma utilise une architecture de type en couche car on remarque plusieurs couches empilée de manière verticale.
 
 ## Schéma C
 
