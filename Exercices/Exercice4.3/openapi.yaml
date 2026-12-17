@@ -1,0 +1,56 @@
+info:
+  title: APIFlask
+  version: 0.1.0
+tags: []
+paths:
+  /:
+    get:
+      parameters: []
+      responses:
+        "200":
+          content:
+            application/json:
+              schema: {}
+          description: Successful response
+      summary: Hello World
+  /machines:
+    get:
+      parameters: []
+      responses:
+        "200":
+          content:
+            application/json:
+              schema: {}
+          description: Successful response
+      summary: Test
+  /machines/{id}:
+    get:
+      parameters:
+        - in: path
+          name: id
+          schema:
+            type: integer
+          required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              schema: {}
+          description: Successful response
+        "404":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HTTPError"
+          description: Not found
+      summary: Get Machine
+openapi: 3.1.0
+components:
+  schemas:
+    HTTPError:
+      properties:
+        detail:
+          type: object
+        message:
+          type: string
+      type: object
